@@ -1,0 +1,24 @@
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = false
+fileWatcherType = "poll"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#087f8c"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef5f5"
+textColor = "#15343a"
+font = "sans-serif"
+baseFontSize = 16
+baseRadius = "medium"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#f0f6f6"
+secondaryBackgroundColor = "#ffffff"
